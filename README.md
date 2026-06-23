@@ -32,6 +32,7 @@ Tools for scanning, rating, and protecting MCP servers and agent skills.
 | **[SpiderRating PreToolUse Hook](https://github.com/teehooai/spiderrating/tree/master/skills/spidershield/hooks)** | Claude Code hook that checks every MCP tool call against SpiderRating before execution — zero install, copy-paste config | Copy config snippet | [Hook template](https://github.com/teehooai/spiderrating/blob/master/skills/spidershield/hooks/pretooluse-hook.json) |
 | **[spidershield skill](https://github.com/teehooai/spiderrating/tree/master/skills/spidershield)** | Claude Code / Cursor / Windsurf skill — `/spidershield scan`, `/spidershield check <owner/repo>`, `/spidershield hook` | Install via SKILL.md | [Skill](https://github.com/teehooai/spiderrating/tree/master/skills/spidershield) |
 | **[spidershield-action](https://github.com/teehooai/spiderrating/tree/master/action)** | GitHub Action — CI gate on trust score threshold, PR comment with findings, badge generation | Add workflow YAML | [action.yml](https://github.com/teehooai/spiderrating/blob/master/action/action.yml) |
+| **[Armorer Guard](https://github.com/ArmorerLabs/Armorer-Guard)** | Local Rust runtime scanner and MCP proxy for prompt injection, credential leakage, exfiltration, and unsafe tool-call arguments | `cargo install armorer-guard --locked` | [MCP quickstart](https://github.com/ArmorerLabs/Armorer-Guard/blob/main/docs/MCP_QUICKSTART.md) |
 
 **Quick start (MCP server for Claude Desktop):**
 ```json
